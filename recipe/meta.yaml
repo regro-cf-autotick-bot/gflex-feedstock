@@ -1,5 +1,5 @@
 {% set name = "gflex" %}
-{% set version = "1.1.0" %}
+{% set version = "1.4.0" %}
 
 package:
   name: "{{ name|lower }}"
@@ -7,11 +7,11 @@ package:
 
 source:
   url: https://github.com/awickert/gFlex/archive/v{{ version }}.tar.gz
-  sha256: dc722606dbc6a549c84bc86849419bc43e4fcd9c0d8329984fe6fbf6b0b209d4
+  sha256: 7be8b4a82c3cb016895f6f5d9821c3b7f580883830ced7bfcb0c138782b4cfe5
 
 
 build:
-  number: 1
+  number: 0
   entry_points:
     - gflex = gflex:main
   script: "{{ PYTHON }} -m pip install . -vv"
